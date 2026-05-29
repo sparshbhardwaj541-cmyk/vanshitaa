@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  overflow:hidden;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background-image:url("https://www.psdgraphics.com/wp-content/uploads/2022/01/white-math-paper-texture.jpg");
+  background-size:cover;
+  background-position:center;
+
+  touch-action:none;
+}
+
+.paper{
+  position:absolute;
+
+  background-image:url("https://i0.wp.com/textures.world/wp-content/uploads/2018/10/2-Millimeter-Paper-Background-copy.jpg?ssl=1");
+  background-size:500px;
+
+  padding:20px;
+  width:300px;
+  max-width:90vw;
+
+  border-radius:10px;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+  transform:rotateZ(-5deg);
+
+  cursor:grab;
+
+  user-select:none;
+}
+
+.paper:active{
+  cursor:grabbing;
+}
+
+.paper.image{
+  padding:15px;
+}
+
+.paper.image img{
+  width:100%;
+  max-height:300px;
+  object-fit:cover;
+  border-radius:10px;
+
+  pointer-events:none;
+}
+
+.paper.heart{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  padding:0;
+}
+
+.paper.heart::after{
+  content:"";
+  position:absolute;
+  inset:0;
+
+  background-image:url('https://cdn.pixabay.com/photo/2016/03/31/19/25/cartoon-1294994__340.png');
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:150px;
+
+  opacity:0.7;
+}
+
+p{
+  font-family:'Zeyada', cursive;
+  font-size:2.2rem;
+  color:rgb(0,0,100);
+
+  text-align:center;
+}
+
+.red{
+  color:red;
+}
+
+@media(max-width:600px){
+
+  .paper{
+    width:260px;
+    padding:15px;
+  }
+
+  p{
+    font-size:1.8rem;
+  }
+
+  .paper.heart{
+    width:150px;
+    height:150px;
+  }
+
+  .paper.heart::after{
+    background-size:100px;
+  }
+}
